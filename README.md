@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/assets/tama.svg" alt="Tamá, the Tamandua mascot: a blue anteater in a hoodie catching a bug with its tongue" width="240">
+</p>
+
 # Tamandua
 
 Reference architecture for agentic triage of GitHub issues and pull requests, built with
@@ -43,6 +47,7 @@ code, LLM calls or agents.
 docs/
   plan.md              Specialization plan (12 weeks + months 4–12)
   adr/                 Architecture Decision Records
+  assets/              Images (Tamá, the mascot)
 weeks/
   01-02/
     week-01.md         Detailed plan for week 1 (Ultralearning)
