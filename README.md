@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/tama.svg" alt="Tamá, the Tamandua mascot: a blue anteater in a hoodie catching a bug with its tongue" width="240">
+  <img src="docs/assets/tama.svg" alt="Tamá, the Tamandua mascot" width="240">
 </p>
 
 # Tamandua
@@ -12,6 +12,10 @@ Java, Quarkus and Quarkus Flow.
 ## Meet Tamá
 
 *Tamá eats your bugs, so maintainers don't have to.*
+
+<p align="center">
+  <img src="docs/assets/tama.png" alt="Tamá, the Tamandua mascot: a blue anteater in a hoodie catching a bug with its tongue" width="240">
+</p>
 
 Tamá is a tamanduá (anteater), the project's mascot. Anteaters live on ants and termites:
 they dig deep into the nest with a long tongue, eat a little and move on without destroying
